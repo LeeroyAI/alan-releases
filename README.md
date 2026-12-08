@@ -34,7 +34,7 @@ Keys go into your Keychain. They never leave your Mac in a file.
 
 ## Upgrade
 
-A running A.L.A.N checks this repo every 6 hours.
+A running A.L.A.N checks this repo every hour.
 
 When a newer release is out, you get:
 
@@ -43,7 +43,9 @@ When a newer release is out, you get:
 
 Both wait until you are off any Teams or Zoom call.
 
-To upgrade, download the new DMG and run A.L.A.N Setup again. It keeps your settings, keys and speech models. It replaces the apps, then restarts Alan. This usually takes a minute or two.
+From 0.1.30, click the pill to upgrade. A.L.A.N downloads the new DMG, checks its checksum and Apple signature, then opens Setup. Click **Upgrade now** to finish.
+
+On older versions, download the new DMG and run A.L.A.N Setup again. It keeps your settings, keys and speech models. It replaces the apps, then restarts Alan. This usually takes a minute or two.
 
 You can also check by hand: open A.L.A.N Setup and press **Check for updates**.
 
